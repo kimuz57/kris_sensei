@@ -1,0 +1,2 @@
+source /data/lab08/build/gdbinit/symbols
+source /data/lab08/build/gdbinit/connect
